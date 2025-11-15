@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Poppins font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Timer Favicon -->
+    <link rel="icon" src="images/x-icon" href="images/timer.png">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Title -->
+    <title>Pomodoro Timer</title>
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+
+            <div class="time-display">
+                <h1 class="time-displayed" id="time-displayed"><span id="set-minutes">00</span>:<span id="set-seconds">00</span></h1>
+                <!-- <h2 class="second" id="second">00</h2> -->
+            </div>
+
+            <div class="btns">
+                <div id="min">
+                    <p>MIN</p>
+                    <button id="min-btn">M</button>
+                </div>
+
+                <div id="sec">
+                    <p>SEC</p>
+                    <button id="sec-btn">S</button>
+                </div>
+
+                <div id="st-sp">
+                    <p>START/STOP</p>
+                    <button class ="st-sp-btn" id="st-sp-btn" data-standsp="st-sp-btn">START</button>
+                </div>
+
+            </div>
+            <button id="reset-btn">Reset</button>    
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+

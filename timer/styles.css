@@ -1,0 +1,142 @@
+@font-face {
+    font-family: "digital-7";
+    src: url("fonts/digital-7.ttf");
+}
+
+body { 
+    background-color: #4285F4;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+
+}
+
+.container {
+    width: 50%;
+    background: white;
+    width: 400px;
+    min-height: 400px;
+    display: block;
+    margin: 200px auto;
+    position: relative;
+    padding-top: 40px;
+    border-radius: 30px;
+
+
+}
+ .time-display {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin: auto;
+    margin-bottom: 30px;
+    background: #c3c3c3;
+    width: 200px;
+    border-radius: 10px;
+    padding: 0px;
+    
+}
+
+
+
+
+.time-displayed {
+    font-family: "digital-7";
+    font-size: 80px;
+    margin: auto;
+    padding: auto; 
+}
+/* .second {
+    font-family: "digital-7";
+    font-size: 50px;
+    margin-right: 40px;
+} */
+
+.btns {
+    display: flex;
+    justify-content: space-around;
+    margin: 0px 30px;
+}
+
+
+
+#min-btn, #sec-btn{
+    outline: none;
+    border: none;
+    background: #4285F4;
+    border-radius: 20px;
+    aspect-ratio: 1;
+    width: 70px;
+    height: 70px;
+}
+
+.st-sp-btn {
+    outline: none;
+    border: none;
+    background: #77AB54;
+    border-radius: 20px;
+    aspect-ratio: 1;
+    width: 70px;
+    height: 70px;
+}
+
+#min, #sec, #st-sp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+
+#min-btn, #sec-btn, #st-sp-btn {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+    margin-top: 0px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+#st-sp-btn {
+    font-size: 18px;
+}
+
+#reset-btn{
+    background: #ff0000;
+    display: block;
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-top: 50px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+
+
+#reset-btn:hover{
+    background: #f36666;
+    transition: 0.3s;
+}
+
+
+#min-btn:hover, #sec-btn:hover{
+    background-color: #80adf5;
+}
+
+
+.if-stop{
+    background-color: #ff0000;
+}
+
+
+
+
